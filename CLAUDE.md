@@ -63,4 +63,4 @@ echo '["TVs/Samsung/Samsung_QN43Q60AAF.ir"]' > /tmp/changed.json
 LINTER_CONFIG=.fff-ir-lint.json python /tmp/fff-ir-lint/main.py github2 json:/tmp/changed.json
 ```
 
-`.fff-ir-lint.json` defines a `name-check`: per folder glob, it maps regexes of non-standard button names (e.g. `vol +`, `pwr`, `channel down`) to the canonical name the linter will suggest. Note its audio rule targets `Audio_Receivers/*`, which doesn't match the real `Audio_and_Video_Receivers/` folder, so receivers aren't name-checked today.
+`.fff-ir-lint.json` defines a `name-check`: per folder glob, it maps regexes of non-standard button names (e.g. `vol +`, `pwr`, `channel down`) to the canonical name the linter will suggest. Its folder globs must match real top-level folder names exactly, or that category silently goes unchecked.
