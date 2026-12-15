@@ -64,7 +64,7 @@
           "$group:power-off"
         ]
       },
-      "Audio_Receivers/*,SoundBars/*,Speakers/*": {
+      "Audio_and_Video_Receivers/*,SoundBars/*,Speakers/*": {
         "Power": [
           "$group:power-toggle"
         ],
